@@ -1,0 +1,61 @@
+[
+    {
+        "id":"1",
+        "img":"/img/img_1.png",
+         "name":"Black iPhone Speaker",
+        "sale":"Get up to 10% off Today Only!",
+        "price_new": "$ 249.99",
+        "price_old": "/ $ 249.99",
+        "starsImg":"/img/stars.png",
+        "stars":5
+    },
+    {
+        "id":"2",
+        "img":"/img/img_2.png",
+        "sale":"Get up to 20% off Today Only!",
+        "name":"Black iPhone Speaker",
+        "price_new": "$ 249.99",
+        "price_old": "/ $ 249.99",
+        "starsImg":"/img/stars.png",
+        "stars":5
+    },
+    {
+        "id":"3",
+        "img":"/img/img_3.png",
+        "sale":"Get up to 50% off Today Only!",
+        "name":"iOS Keyboard",
+        "price_new": "$ 249.99",
+        "price_old": "/ $ 249.99",
+        "starsImg":"/img/stars.png",
+        "stars":4
+    },
+    {
+        "id":"4",
+        "img":"/img/img_4.png",
+        "sale":"Get up to 50% off Today Only!",
+        "name":"Mackbook Pro",
+        "price_new": "$ 2049.99",
+        "price_old": "/ $ 249.99",
+        "starsImg":"/img/stars.png",
+        "stars":4
+    },
+    {
+        "id":"5",
+        "img":"/img/img_5.png",
+        "sale":"Get up to 50% off Today Only!",
+        "name":"Black Headphone",
+        "price_new": "$ 249.99",
+        "price_old": "/ $ 249.99",
+        "starsImg":"/img/stars.png",
+        "stars":4
+    },
+    {
+        "id":"6",
+        "img":"/img/img_6.png",
+        "name":"iPhone Speaker",
+        "price_new": "$ 249.99",
+        "price_old": "/ $ 249.99",
+        "starsImg":"/img/stars.png",
+        "stars":4
+    }
+]
